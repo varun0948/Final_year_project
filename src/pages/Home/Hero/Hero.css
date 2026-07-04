@@ -1,0 +1,125 @@
+/* ============================
+   Hero Section
+============================ */
+
+.hero {
+  position: relative;
+
+  width: 100%;
+  min-height: calc(100vh - 80px);
+
+  display: flex;
+  align-items: center;
+
+  background: linear-gradient(135deg, #f8fbff 0%, #eef7ff 50%, #ffffff 100%);
+
+  overflow: hidden;
+
+  padding: 80px 0 180px;
+}
+
+/* ============================
+   Container
+============================ */
+
+.hero-container {
+  width: 90%;
+  max-width: 1400px;
+
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  align-items: center;
+
+  gap: 4rem;
+}
+
+/* ============================
+   Left Side
+============================ */
+
+.hero-content {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 1.8rem;
+}
+
+/* ============================
+   Right Side
+============================ */
+
+.hero-image {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+.hero-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:.6rem;
+
+    width:max-content;
+
+    padding:10px 20px;
+
+    background:white;
+
+    border-radius:50px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+}.hero-content h1{
+
+    font-size:4.2rem;
+
+    line-height:1.1;
+
+    font-weight:700;
+
+    color:var(--dark);
+
+}
+
+.typing-text{
+
+    color:var(--primary);
+
+}.hero-content p{
+
+    max-width:600px;
+
+    line-height:1.8;
+
+    color:var(--text);
+
+    font-size:1.05rem;
+
+}.hero-content .button{
+
+    width:max-content;
+
+    margin-top:15px;
+
+}.hero-image{
+
+    height:650px;
+
+    border-radius:30px;
+
+    background:#dbeafe;
+
+}

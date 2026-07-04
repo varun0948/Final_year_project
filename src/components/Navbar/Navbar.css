@@ -1,0 +1,30 @@
+header {
+  height: 80px;
+
+  background: white;
+}
+.login-btn {
+  padding: 12px 28px;
+
+  border-radius: 50px;
+
+  background: var(--primary);
+
+  color: white;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.25);
+}
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+}
